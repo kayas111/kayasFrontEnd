@@ -332,13 +332,17 @@ background-color:rgb(244, 244, 244);
 
 .section1{
   
-  background-color: rgba(52, 51, 51, 0.108);
+  background-color: rgba(0, 0, 0, 0.089);
   padding: 8px;
-  border-radius: 3px;
+  border-radius: 0px;
+  border:1px solid rgba(0, 0, 0, 0.05);
   
   
 }
-
+ .section1heading{
+  font-weight: bold;
+  font-size: 15px;
+ }
 
 
 .makererepostersHeadlineContainer1{

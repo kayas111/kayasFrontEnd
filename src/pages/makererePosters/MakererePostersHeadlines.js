@@ -152,7 +152,7 @@ return(<>
     if(cookies.user && cookies.user.contact==703852178){
         return(<>
         <div class="section1">
-            <div style={{paddingBottom:"4px"}} class="bold">Add new headline</div>
+            <div style={{paddingBottom:"4px"}} class="section1heading">Add new headline</div>
         <textarea type="text" class="form-control" autoComplete="off" row={4} id="addPosterHeadline" placeholder='Type headline'></textarea>
         <div class="status">{status}</div>
         <div class="btn btn-sm btn-success fullButtonWidth" onClick={()=>{
@@ -216,7 +216,7 @@ return(<>
 <div class="row">
 
 
-<div class="col-8"><div class="pageLabel">Makerere headlines {(()=>{
+<div class="col-8"><div class="section1heading">Makerere headlines {(()=>{
        if(makererePostersHeadlines){
         return(<>
         ({makererePostersHeadlines.length})
@@ -335,7 +335,7 @@ return(<div style={{marginLeft:"auto"}}>
 
 <p></p>
 <div class="section1" >
-                <div>WhatsApp groups you may wish to join:</div>
+                <div class="section1heading">WhatsApp groups you may wish to join:</div>
             <div style={{paddingTop:"6px",paddingBottom:"20px"}} class="flexDisplayWithGap">
             {/* <a href="https://wa.me/256703852178?text=Hello%20Kayas,%20I%20wish%20to%20add%20a%20poster."><div class="btn btn-sm btn-warning">Add poster</div></a>
 

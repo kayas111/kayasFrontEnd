@@ -92,7 +92,7 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
                <div class="col-md-3"></div>
                <div class="col-md-6">
                
-             <div style={{paddingTop:"15px"}}> 
+             <div style={{paddingTop:"10px"}}> 
 
             
 
@@ -108,24 +108,33 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
        }
     }
 })()}
-<div class="light" style={{paddingBottom:"15px",textAlign:"center",fontSize:"20px"}}>
+
+
+
+<div style={{display:"flex"}}>
+
+
 
 {(()=>{
     if(kayasersNumb){
     
         return(<>
- <div>{kayasersNumb} subscribers</div>
+ <span style={{padding:"7px",textAlign:"center",fontSize:"14px",background:"black",color:"white",margin:"auto",borderRadius:"1px"}}>
+ {kayasersNumb} users
+</span>
    
     </>)}
 })()}
 
 
 
-</div>
 
+</div>
+<p></p>
+<div class="section1">
              <div style={{textAlign:"center"}}>
              
-                <div style={{padding:"20px"}}>
+                <div style={{padding:"10px"}}>
                     
                 <div class='light'>Welcome!</div>
                     <div class="pageLabel" style={{textAlign:"center"}}>Select an option</div>
@@ -135,9 +144,9 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
              
              </div>
 
+             
 
-
-<div class="flexDisplayWithGap" style={{justifyContent:"center"}}>
+<div class="flexDisplayWithGap" style={{justifyContent:"center",paddingBottom:"18px"}}>
 <Link to={'/pages/hostels/hostelslist'}><div class="btn btn-sm btn-success">Makerere Hostels</div></Link>
 <Link to={'/pages/makerereposters/makererepostershome'}><div class="btn btn-sm btn-success">Makerere updates/posters</div></Link>
 
@@ -155,11 +164,11 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
    (Air BnBs)</div></div></Link>
 </div>
 
-
+</div>
 
 
       
-               <div style={{paddingTop:"40px"}}><MessageComponent  message="Use the menu at the top to explore more products and services. Incase a page is not responsive, it means it is undergoing maintenance"/></div>
+               <div style={{paddingTop:"15px"}}><MessageComponent  message="Use the menu at the top to explore more products and services. Incase a page is not responsive, it means it is undergoing maintenance"/></div>
                
                 </div>
                </div>

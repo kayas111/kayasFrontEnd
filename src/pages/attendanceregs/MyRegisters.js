@@ -53,8 +53,14 @@ useEffect(()=>{
            
           return(<div>
             
-            <div class="pageLabel">Send one SMS message to many contacts at once.</div>
-      <div class="pageDescription">Create a register and save contacts to that register. You'll be able to send an SMS message to all those contacts at once. You can also make quick phones calls to all the contacts.</div>
+            <div class="section1">
+            <div class="section1heading">
+            Send the same SMS message to many contacts at once.
+            </div>
+              
+      <div class="pageDescription">Log into your account, then create a register, then save contacts to that register, then send the same SMS message to all the contacts at once. You can also make quicker phones calls to all the contacts.</div>
+      </div>
+
 <p></p><p></p>
           <MessageComponent message="Use the login button at the top and first log in." /></div>)    
       

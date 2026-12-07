@@ -7,10 +7,18 @@ export function PaymentsHomepage(){
 <div class="row">
     <div class="col-md-3"></div>
     <div class="col-md-6">
-        <div class="pageLabel">Tickets & Payments</div>
-        <div class="pageDescription">Create tickets/services or pay for them online.</div><p></p>
+
+
+     
+<div class="section1">
+<div class="section1heading">Tickets & Payments</div>
+        <div class="pageDescription">Create tickets/services or pay for them online.</div>
+
+<div style={{paddingBottom:"20px",paddingTop:"8px"}}>
 <PaymentsNav/>
-<div style={{paddingBottom:"200px"}}></div>
+</div>
+</div>
+
     </div>
     <div class="col-md-3"></div>
 </div>

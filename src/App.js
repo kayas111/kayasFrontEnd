@@ -237,14 +237,12 @@ if(resp.length==0){
 <div  class="navbar-collapse justify-content-md-right collapse navB" id="navbarsExample08" >
 
  <ul  class="navbar-nav" style={{display:"flex",flexWrap:"wrap",justifyContent:"left",paddingTop:"1px"}}>
- <li class="nav-item">
-   <a class="orangeHoverEffect nav-link" href="/pages/makerereposters/makererepostershome"><span>Makerere posters</span></a>
-   </li>
+
  <li class="nav-item">
    <a class="orangeHoverEffect nav-link" href="/pages/hostels/hostelslist"><span>Makerere hostels</span></a>
    </li>
    <li class="nav-item">
-   <a class="orangeHoverEffect nav-link" href="/pages/pubarticles/sharemyarticles/773367078"><span>Makerere updates</span></a>
+   <a class="orangeHoverEffect nav-link" href="/pages/makerereposters/makererepostershome"><span>Makerere updates/posters</span></a>
    </li>
 
  <li class="nav-item">
