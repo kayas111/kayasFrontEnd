@@ -18,10 +18,10 @@ export function AirBnbsHome (){
 
     let airBnbs=[
 
-{description:'Block A H4: Studio room (bed space, bathroom & kitchen area)',location:"Makerere Kikoni",price:"90,000 UGX per 24 hours",imgs:[img10,img11,img12,img13]},
-{description:'Block B H14: Sitting room, bedroom, bathroom & kitchen area',location:"Makerere Kikoni",price:"100,000 UGX per 24 hours",imgs:[img1,img2,img3,img4]},
-{description:'Block A H20: Sitting room, bedroom, bathroom & Kitchen area',location:"Makerere Kikoni",price:"100,000 UGX per 24 hours",imgs:[img5,img6]},
-{description:'Block A H1: Studio room (bed space, bathroom & kitchen area)',location:"Makerere Kikoni",price:"90,000 UGX per 24 hours",imgs:[img7,img9,img8]}
+{description:'Block A H4: Studio room (bed space, bathroom & kitchen area)',location:"Makerere - Kikoni",price:"90,000 UGX per 24 hours",imgs:[img10,img11,img12,img13]},
+{description:'Block B H14: Sitting room, bedroom, bathroom & kitchen area',location:"Makerere - Kikoni",price:"100,000 UGX per 24 hours",imgs:[img1,img2,img3,img4]},
+{description:'Block A H20: Sitting room, bedroom, bathroom & Kitchen area',location:"Makerere - Kikoni",price:"100,000 UGX per 24 hours",imgs:[img5,img6]},
+{description:'Block A H1: Studio room (bed space, bathroom & kitchen area)',location:"Makerere - Kikoni",price:"90,000 UGX per 24 hours",imgs:[img7,img9,img8]}
 
 
     ]
@@ -34,12 +34,22 @@ export function AirBnbsHome (){
 <div class="row">
 <div class="col-md-3"></div>
 <div class="col-md-6">
-    <div class="pageLabel">Air Bnbs</div>
-    <div class="PageDescription">Short term accommodation</div><p></p>
+    <div class="section1">
+        <div class="section1heading"> Air Bnbs</div>
+        <div>Rates per 24 hours: 90,000 shs, 100,000 shs and 130,000 shs.<p></p>
+        Location: Makerere - Kikoni.<p></p>
+        90,000 shs (studio room - one big sitting room with a bed within the same room). <p></p>
+        100,000 shs and 130,000 shs (The sitting room and bedroom are separate rooms). <p></p>
+        All rooms have washroom, kitchen area with all cooking equipment like gas and utencils.
+         </div><p></p>
+        
 
-    <div class="btn btn-sm btn-success" onClick={()=>{
-        window.alert('WhatsApp or Call 0703852178 (Kayas)')
-    }}>Book NOW</div><p></p>
+<a href="https://wa.me/256703852178"><span class="btn btn-sm btn-success"> <span class="fa-brands fa-whatsapp"></span> | <span class="fa fa-phone"></span> Book Now</span></a>
+
+    </div>
+   <p></p>
+    
+<p></p>
 
 {(()=>{
 
@@ -53,13 +63,16 @@ return(
        
          <div class="airBnbContainer1">
 
-<div class="airBnbContainer2">
-        <div class="flexDisplayWithGap">
+<div class="airBnbContainer2" >
+        
+        <div class="flexDisplayWithGap" style={{justifyContent:"center"}}>
+            
+         
        {(()=>{
         if(airBnb.imgs && airBnb.imgs.length != 0){
            return (
             airBnb.imgs.map(imgVariableName=>{
-                return ( <img loading='lazy' src={imgVariableName} class="airBnbImg d-block w-100" />)
+                return ( <img loading='lazy' src={imgVariableName} class="airBnbImg d-block w-25" />)
             })
            )
         }else

@@ -2,7 +2,8 @@
 import React, { useEffect, useState } from 'react'
 import { CreditTraderAccountBalance, GetControlVariables, GetTradingDetails, MessageComponent } from './Functions'
 import { Link, useParams } from 'react-router-dom/cjs/react-router-dom.min'
-
+import bg1 from './imgs/bg1.jpg'
+import phoneUser from './imgs/phoneUser.jpg'
 export function Homepage(){
     let parameters=useParams()
     const [traderDetails,setTraderDetails]=useState()
@@ -87,12 +88,12 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
 
 
     return(
-        <div class="componentPadding">
+        <div class="componentPadding" style={{background: `url(${bg1})`}}>
             <div class="row">
                <div class="col-md-3"></div>
                <div class="col-md-6">
                
-             <div style={{paddingTop:"10px"}}> 
+             <div > 
 
             
 
@@ -111,17 +112,21 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
 
 
 
-<div style={{display:"flex"}}>
 
 
+<div style={{display:"flex",paddingBottom:"5px"}}>
+<img style={{margin:"auto",borderRadius:"100%"}} src={phoneUser} class="homepagePhoneUser d-block w-50" />
+
+</div>
+<div style={{paddingBottom:"20px"}}>
 
 {(()=>{
     if(kayasersNumb){
     
         return(<>
- <span style={{padding:"7px",textAlign:"center",fontSize:"14px",background:"black",color:"white",margin:"auto",borderRadius:"1px"}}>
+ <div style={{width:"85%",padding:"4px",borderTopLeftRadius: "20px",borderTopRightRadius:"20px",textAlign:"center",fontSize:"20px",margin:"auto",border:"0px solid orange",background:"orange",color:"black"}}>
  {kayasersNumb} users
-</span>
+</div>
    
     </>)}
 })()}
@@ -130,23 +135,19 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
 
 
 </div>
-<p></p>
-<div class="section1">
+
+
+
+<div class="homepageOptions" >
+    
+
              <div style={{textAlign:"center"}}>
              
-                <div style={{padding:"10px"}}>
-                    
-                <div class='light'>Welcome!</div>
-                    <div class="pageLabel" style={{textAlign:"center"}}>Select an option</div>
-             </div>
-          
-            
-             
-             </div>
+                <div class="homepageOptionsButtons">
+                <span style={{fontSize:"23px",paddingBottom:"2px"}}>Select an option:</span>
+               
 
-             
-
-<div class="flexDisplayWithGap" style={{justifyContent:"center",paddingBottom:"18px"}}>
+                    <div class="flexDisplayWithGap" style={{justifyContent:"center",paddingBottom:"18px",paddingTop:"18px"}}>
 <Link to={'/pages/hostels/hostelslist'}><div class="btn btn-sm btn-success">Makerere Hostels</div></Link>
 <Link to={'/pages/makerereposters/makererepostershome'}><div class="btn btn-sm btn-success">Makerere updates/posters</div></Link>
 
@@ -164,16 +165,32 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
    (Air BnBs)</div></div></Link>
 </div>
 
+
+
+             </div>
+          
+             
+             </div>
+
+             
+
+
+
 </div>
-
-
-      
-               <div style={{paddingTop:"15px"}}><MessageComponent  message="Use the menu at the top to explore more products and services. Incase a page is not responsive, it means it is undergoing maintenance"/></div>
-               
+       
                 </div>
+              
+                <div style={{paddingTop:"25px",paddingBottom:"120px"}}>
+                <MessageComponent  message="Use the menu at the top to explore more products and services. Incase a page is not responsive, it means it is undergoing maintenance"/></div>
+
                </div>
+             
                <div class="col-md-3"></div>
+
+
+
             </div>
+          
         </div>
     )
 }

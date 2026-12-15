@@ -267,7 +267,7 @@ if(resp.length==0){
    </li>
 
    <li class="nav-item">
-   <a class="orangeHoverEffect nav-link" href="/pages/accountdetails"><span>Account</span></a>
+   <a class="orangeHoverEffect nav-link" href="/pages/accountdetails"><span>My account</span></a>
    </li>
 
 

@@ -15,7 +15,7 @@ body {
   flex: 1; /* take all remaining space */
   height: 100%;
   margin: 0;
-  font-family:'Arial',sans-serif;
+  font-family:'Times New Roman',serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   font-size: 13px;
@@ -328,7 +328,19 @@ background-color:rgb(244, 244, 244);
  
  
 }
+.homepageOptions{
+  background: rgba(255, 255, 255, 0.42);
+  padding: 7px;
+  border-radius: 3px;
+  border: 1px solid orange;
 
+}
+.homepageOptionsButtons{
+  background: rgba(255, 255, 255, 0.52);
+  padding: 7px;
+  border-radius: 3px;
+
+}
 
 .section1{
   
@@ -414,8 +426,12 @@ font-size: 14px;
 }
 
 .airBnbImg{
-  height: 220px;
-  width: auto !important;
+  height: auto;
+  width: 150px !important;
+}
+.homepagePhoneUser{
+  height: auto;
+  width: 180px !important;
 }
 .airBnbContainer1{
  
@@ -423,16 +439,19 @@ font-size: 14px;
 }
 .airBnbContainer2{
   
-  padding: 6px;
-  background-color: #ececec;
+  padding: 10px;
+  border-radius: 2px;
+  background-color: #bdbdbda2;
+  text-align: center;
+
 }
 
 .airBnbPrice{
-  font-size: 16px;
-  font-weight: bold;
+  font-size: 13px;
+  
   color: orange;
   background-color: black;
-  padding: 4px;
+  padding: 7px;
   border-radius: 2px;
  
 }
