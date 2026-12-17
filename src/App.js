@@ -651,7 +651,7 @@ export function Basenavele(){
   const [totalBnplDailyPromotions,setTotalBnplDailyPromotions]=useState('')  
   const [egoSmsAccBal,setEgoSmsAccBal]=useState('')
   const [tradersTotalCredit,setTradersTotalCredit]=useState('')
-  const [smsService,setSmsService]=useState('loading......')
+  const [smsService,setSmsService]=useState('status loading...')
   let a=6
   useEffect(()=>{
     let tradersBal=0,egoBal=0;
@@ -682,19 +682,19 @@ export function Basenavele(){
        
   },[])
   
-
+let style={padding:"4px"}
   
   return (
     <footer class="basenave">
      
-<div class="row">
-  <div><span class="fa fa-copyright"></span> Copyright 2025 KAYAS.</div>
- <div><span class="fa-brands fa-whatsapp"> </span> 0703852178 </div>
+<div class="flexDisplayWithGap" style={{justifyContent:"center"}}>
+  <div style={style}><span class="fa fa-copyright"></span> Copyright 2025 KAYAS.</div>
+ <div style={style}><span class="fa-brands fa-whatsapp"> </span> 0703852178 </div>
  
- <div><span class="fa fa-envelope"> </span> alwayskayas@gmail.com </div>
+ <div style={style}><span class="fa fa-envelope"> </span> alwayskayas@gmail.com </div>
 
-<div>EgoBal {egoSmsAccBal}/{tradersTotalCredit} TTC</div>
-<div>Sms service <span dangerouslySetInnerHTML={{__html: smsService}}/></div>
+<div style={style}>EgoBal {egoSmsAccBal}/{tradersTotalCredit}</div>
+<div style={style}>Sms service <span dangerouslySetInnerHTML={{__html: smsService}}/></div>
 
 
 

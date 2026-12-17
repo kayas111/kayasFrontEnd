@@ -4,7 +4,7 @@ import {MessageComponent } from '../Functions';
 import { AttendenceRegisterNav } from './AttendanceRegsHome';
 import {CreateAttendanceRegister} from './CreateAttendanceRegister';
 import {useCookies} from 'react-cookie'
-
+import smartPhones from'../imgs/5smartphones.jpg'
 import {Link} from 'react-router-dom';
 
 export function MyRegisters(){
@@ -52,17 +52,37 @@ useEffect(()=>{
     if((cookies.user)==undefined){
            
           return(<div>
+
+
+
+<div style={{display:"flex"}}>
+<img src={smartPhones} class="d-block" style={{paddingBottom:"3px", width:"100%",height:"auto",margin:"auto"}}/>
+</div>
             
-            <div class="section1">
-            <div class="section1heading">
-            Send the same SMS message to many contacts at once.
+            <div>
+            <div class="bold">
+            Send the same SMS message to many phone numbers at once.
             </div>
               
-      <div class="pageDescription">Log into your account, then create a register, then save contacts to that register, then send the same SMS message to all the contacts at once. You can also make quicker phones calls to all the contacts.</div>
+      <div class="">
+        Use it to notify clients about new products, remind people about meetings & deadlines, notify clients about discounts, offers, etc.
+      </div>
       </div>
 
-<p></p><p></p>
-          <MessageComponent message="Use the login button at the top and first log in." /></div>)    
+
+
+<div style={{textAlign:"center",paddingTop:"13px",paddingBottom:"30px"}}>
+
+  <div style={{fontSize:"30px"}}>  Get the system Now</div>
+  <a href="https://wa.me/256703852178">
+<span class="btn btn-sm btn-success" style={{borderRadius:"150px"}}><span class="fa-brands fa-whatsapp"> </span> | <span class="fa fa-phone"> </span> 0703852178</span>
+  </a>
+  
+  </div>
+
+          
+          
+          </div>)    
       
       }else{
       

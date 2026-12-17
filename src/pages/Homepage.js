@@ -114,17 +114,18 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
 
 
 
-<div style={{display:"flex",paddingBottom:"5px"}}>
-<img style={{margin:"auto",borderRadius:"100%"}} src={phoneUser} class="homepagePhoneUser d-block w-50" />
+<div style={{display:"flex",paddingBottom:"0px"}}>
+<img style={{margin:"auto",borderRadius:"100%",border:"2px solid orange"}} src={phoneUser} class="homepagePhoneUser d-block w-50" />
 
 </div>
-<div style={{paddingBottom:"20px"}}>
+<div style={{paddingBottom:"0px"}}>
 
 {(()=>{
     if(kayasersNumb){
     
         return(<>
- <div style={{width:"85%",padding:"4px",borderTopLeftRadius: "20px",borderTopRightRadius:"20px",textAlign:"center",fontSize:"20px",margin:"auto",border:"0px solid orange",background:"orange",color:"black"}}>
+ <div style={{width:"65%",padding:"2px",borderTopLeftRadius: "20px",borderTopRightRadius:"20px",
+ textAlign:"center",fontSize:"16px",margin:"auto",border:"0px solid orange",background:"orange",color:"black"}}>
  {kayasersNumb} users
 </div>
    
@@ -179,9 +180,11 @@ CreditTraderAccountBalance(contact,homepageAdvertPaymentAmmount).then(resp=>{
 </div>
        
                 </div>
-              
-                <div style={{paddingTop:"25px",paddingBottom:"120px"}}>
-                <MessageComponent  message="Use the menu at the top to explore more products and services. Incase a page is not responsive, it means it is undergoing maintenance"/></div>
+              <p></p>
+                <div style={{padding:"26px",textAlign:"center",color:"white",background:"black",fontSize:"18px",border:"1px solid white",borderRadius:"2px"}}>
+                Use the menu at the top to explore more products and services.
+               
+               </div>
 
                </div>
              
